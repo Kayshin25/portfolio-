@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KyoForm | Portfolio</title>
+  <meta name="description" content="KyoForm - Website Portofolio Profesional modern dengan tema Dark Purple.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/purple.png">
+
+  <!-- Google Fonts - Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="logo-text">Kyo<span>Form</span></div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+      <p class="loader-status">Memuat data portofolio...</p>
+    </div>
+  </div>
+
+  <!-- Background Glow Elements -->
+  <div class="glow-bg">
+    <div class="glow-circle glow-1"></div>
+    <div class="glow-circle glow-2"></div>
+    <div class="glow-circle glow-3"></div>
+  </div>
+
+  <!-- Header & Navigation (Loaded dynamically) -->
+  <div id="navbar-container"></div>
+
+  <!-- Main Content Wrapper -->
+  <main class="main-content">
+    
+    <!-- SECTION 1: HOME -->
+    <section id="home" class="page-section active">
+      <div class="container hero-container">
+        <div class="hero-text animate-fade-in">
+          <span class="hero-subtitle">Selamat Datang di KyoForm</span>
+          <h1 class="hero-title">Wujudkan inspirasi, <br>menjadi karya nyata</h1>
+          <p class="hero-desc">
+            Menggabungkan desain estetis, performa optimal, dan teknologi mutakhir untuk mewujudkan ide digital Anda. Jelajahi proyek inovatif dan rekam jejak pelatihan profesional saya di sini.
+          </p>
+          <div class="hero-buttons">
+            <a href="#portfolio" class="btn btn-primary"><i class="fa-solid fa-arrow-right"></i> Lihat Portofolio</a>
+            <a href="#about" class="btn btn-secondary"><i class="fa-solid fa-circle-info"></i> Selengkapnya</a>
+          </div>
+        </div>
+        
+        <div class="hero-visual animate-slide-in">
+          <div class="visual-card">
+            <div class="visual-circle"></div>
+            <div class="visual-lines">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="visual-content">
+              <i class="fa-solid fa-code icon-floating-1"></i>
+              <i class="fa-solid fa-cube icon-floating-2"></i>
+              <i class="fa-solid fa-shield-halved icon-floating-3"></i>
+              <div class="visual-tag">Web Enthusiast</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT -->
+    <section id="about" class="page-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Tentang Saya</h2>
+          <p class="section-subtitle">Kenali lebih dekat siapa di balik KyoForm</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Profile Card (Rendered Dynamically) -->
+          <div class="about-profile" id="about-profile-card"></div>
+
+          <!-- Description and Stats (Rendered Dynamically) -->
+          <div class="about-details" id="about-details-container"></div>
+        </div>
+
+        <!-- Skills and Technologies (Rendered Dynamically) -->
+        <div class="skills-section">
+          <h3 class="skills-heading">Keahlian & Teknologi</h3>
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+
+        <!-- Timeline / Experience Section (Rendered Dynamically) -->
+        <div class="timeline-section">
+          <h3 class="skills-heading">Pengalaman Kerja & Pelatihan</h3>
+          <div class="timeline" id="timeline-container"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PORTFOLIO -->
+    <section id="portfolio" class="page-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Portofolio Proyek</h2>
+          <p class="section-subtitle">Daftar proyek unggulan yang telah diselesaikan</p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-container">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="Web">Web App</button>
+          <button class="filter-btn" data-filter="Mobile">Mobile App</button>
+          <button class="filter-btn" data-filter="Game">Game App</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div id="portfolio-grid" class="projects-grid">
+          <!-- Dinamis di-render oleh JS -->
+          <div class="loading-placeholder">
+            <i class="fa-solid fa-circle-notch fa-spin"></i> Memuat proyek dari database...
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section (Loaded dynamically) -->
+  <div id="footer-container"></div>
+
+  <!-- Script JS -->
+  <script src="js/data.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
